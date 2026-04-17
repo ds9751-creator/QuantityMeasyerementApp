@@ -9,6 +9,13 @@ public class Main {
             this.value = value;
         }
 
+public class Main {
+    public static class Feet {
+        private final double value;
+
+        public Feet(double value) {
+            this.value = value;
+        }
         @Override
         public boolean equals(Object obj) {
             if (this == obj) return true;
@@ -51,5 +58,11 @@ public class Main {
     public static void main(String[] args) {
         demonstrateFeetEquality();
         demonstrateInchesEquality();
+    }
+    }
+    public static void main(String[] args) {
+        Feet f1 = new Feet(1.0);
+        Feet f2 = new Feet(1.0);
+        System.out.println("Equal (" + f1.equals(f2) + ")");
     }
 }
